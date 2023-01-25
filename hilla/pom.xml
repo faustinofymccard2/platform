@@ -37,12 +37,10 @@
         <dependency>
             <groupId>dev.hilla</groupId>
             <artifactId>endpoint</artifactId>
-            <version>${hilla.version}</version>
         </dependency>
         <dependency>
             <groupId>dev.hilla</groupId>
             <artifactId>engine-runtime</artifactId>
-            <version>${hilla.version}</version>
         </dependency>
         <dependency>
             <groupId>com.vaadin</groupId>
@@ -132,7 +130,7 @@
                             <goal>copy</goal>
                         </goals>
                         <configuration>
-                            <sourceFile>../versions.json</sourceFile>
+                            <sourceFile>${basedir}/hilla-versions.json</sourceFile>
                             <!-- use vaadin-core-versions.json here, as flow check this file firstly. 
                                  later we should consider to split this file for core and pro components. -->
                             <destinationFile>${basedir}/target/classes/vaadin-core-versions.json</destinationFile>
