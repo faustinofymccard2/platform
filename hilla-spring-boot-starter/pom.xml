@@ -11,7 +11,7 @@
     <groupId>dev.hilla</groupId>
     <artifactId>hilla-spring-boot-starter</artifactId>
     <name>Hilla Spring Boot Starter</name>
-    <description>Spring Boot Starter for Hilla applications.</description>
+    <description>Spring Boot Starter for Hilla applications using Lit.</description>
     <version>${hilla.version}</version>
 
     <repositories>
