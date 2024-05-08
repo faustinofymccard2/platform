@@ -1,2 +1,3 @@
-src/main/dev-bundle
+frontend/index.html
+src/main/bundles
 vite.*.ts
