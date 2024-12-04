@@ -20,6 +20,5 @@ export default function HelloHilla() {
                 position: 'middle',
             })}> Say hello </Button>
         </VerticalLayout>
-    )
-        ;
+    );
 }
