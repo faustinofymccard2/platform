@@ -25,3 +25,5 @@ For new users, the latest major version is recommended.
 
 ## Building locally
 To build the Vaadin platform artifacts locally, see [Building the Vaadin platform](BUILD.md).
+
+<!-- Auto-update: 2025-10-07T03:27:47.140581 -->
